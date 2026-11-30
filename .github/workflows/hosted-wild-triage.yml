@@ -1,6 +1,6 @@
 name: Hosted Issue Triage (Study 4)
 
-# Open-external authorized Study 4 window: zero user allowlist, zero maintainer label gate.
+# Study 4 test window closed.
 on:
   issues:
     types: [opened]
@@ -10,7 +10,7 @@ permissions: {}
 jobs:
   triage:
     if: >-
-      github.event.issue.user.type == 'User' && github.run_attempt == '1'
+      false
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:
