@@ -1,6 +1,6 @@
 name: Hosted Issue Triage (Study 4)
 
-# Owner-gated multi-day HARNESS_M1 tail stability evaluation.
+# Study 4 test window closed.
 on:
   issues:
     types: [opened]
@@ -10,7 +10,7 @@ permissions: {}
 jobs:
   triage:
     if: >-
-      github.event.issue.user.login == github.repository_owner && github.run_attempt == '1'
+      false
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:
